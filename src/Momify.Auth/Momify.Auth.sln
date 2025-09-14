@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Auth.Presentation", "Momify.Auth.Presentation\Momify.Auth.Presentation.csproj", "{A981B130-3846-4554-B21A-936A943DC551}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Auth.Persistence", "Momify.Auth.Persistence\Momify.Auth.Persistence.csproj", "{7838EA50-2258-4F7D-8A31-DE3EE958EE25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Auth.Application", "Momify.Auth.Application\Momify.Auth.Application.csproj", "{0C42B872-C32F-46B8-8ED9-B72265641A87}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A981B130-3846-4554-B21A-936A943DC551}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A981B130-3846-4554-B21A-936A943DC551}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A981B130-3846-4554-B21A-936A943DC551}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A981B130-3846-4554-B21A-936A943DC551}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7838EA50-2258-4F7D-8A31-DE3EE958EE25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7838EA50-2258-4F7D-8A31-DE3EE958EE25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7838EA50-2258-4F7D-8A31-DE3EE958EE25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7838EA50-2258-4F7D-8A31-DE3EE958EE25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C42B872-C32F-46B8-8ED9-B72265641A87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C42B872-C32F-46B8-8ED9-B72265641A87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C42B872-C32F-46B8-8ED9-B72265641A87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C42B872-C32F-46B8-8ED9-B72265641A87}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

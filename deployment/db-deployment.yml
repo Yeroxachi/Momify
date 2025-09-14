@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: momify-db
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: momify-db
+  template:
+    metadata:
+      labels:
+        app: momify-db
+    spec:
+      securityContext:
+        fsGroup: 1001
+        fsGroupChangePolicy: "OnRootMismatch"
+      initContainers:
+      - name: fix-permissions
+        image: alpine:latest
+        command: ['sh', '-c', 'chown -R 1001:1001 /var/lib/postgresql/data && chmod -R 750 /var/lib/postgresql/data']
+        volumeMounts:
+        - name: data-momify-volume
+          mountPath: /var/lib/postgresql/data
+      containers:
+        - name: momify-db
+          image: pgvector/pgvector:0.8.0-pg17
+          env:
+            - name: POSTGRES_DB
+              value: momyfi-db
+            - name: POSTGRES_USER
+              value: admin
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: postgres-password-secret
+                  key: password
+          ports:
+            - containerPort: 5432
+              name: postgres
+          volumeMounts:
+            - name: data-momify-volume
+              mountPath: /var/lib/postgresql/data
+            - name: dshm
+              mountPath: /dev/shm
+      volumes:
+        - name: data-momify-volume
+          persistentVolumeClaim:
+            claimName: data-momify-pvc
+        - name: dshm
+          emptyDir:
+            medium: Memory
+            sizeLimit: 1Gi

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Cities.Presentation", "Momify.Cities.Presentation\Momify.Cities.Presentation.csproj", "{AF6B2F4B-49B1-47D8-B34A-8FC9D0424DC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Cities.Persistence", "Momify.Cities.Persistence\Momify.Cities.Persistence.csproj", "{EB064788-5EB1-4D4B-9CBE-B0317C3F7857}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Momify.Cities.Application", "Momify.Cities.Application\Momify.Cities.Application.csproj", "{1DAF9E8D-55A4-4CCD-ADDE-5E4BF9583E7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF6B2F4B-49B1-47D8-B34A-8FC9D0424DC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF6B2F4B-49B1-47D8-B34A-8FC9D0424DC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF6B2F4B-49B1-47D8-B34A-8FC9D0424DC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF6B2F4B-49B1-47D8-B34A-8FC9D0424DC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB064788-5EB1-4D4B-9CBE-B0317C3F7857}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB064788-5EB1-4D4B-9CBE-B0317C3F7857}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB064788-5EB1-4D4B-9CBE-B0317C3F7857}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB064788-5EB1-4D4B-9CBE-B0317C3F7857}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DAF9E8D-55A4-4CCD-ADDE-5E4BF9583E7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DAF9E8D-55A4-4CCD-ADDE-5E4BF9583E7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DAF9E8D-55A4-4CCD-ADDE-5E4BF9583E7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DAF9E8D-55A4-4CCD-ADDE-5E4BF9583E7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
